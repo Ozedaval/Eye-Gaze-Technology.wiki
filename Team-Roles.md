@@ -1,11 +1,14 @@
-<h3> 2.2 Team Roles </h3>
+<h3> Team Roles </h3>
 
 | Team Member | Project Lead | Project Manager | Developer |
 |-------------|:------------:|:---------------:|:---------:|
-| Maojun      | \alpha      |                 | 	\beta   |
-| Minju       | 	\beta      | \alpha         |           |
-| Soobin      |              | 	\beta         | \alpha   |
-| Kalai       |              | 	\beta         | \alpha   |
+| Maojun      | :star:       |                 | :dizzy:   |
+| Minju       | :dizzy:      |  :star:         |           |
+| Soobin      |              | 	:dizzy:        | :star:    |
+| Kalai       |              | 	:dizzy:        | :star:    |
+
+|**Keys**  |:star: - Primary Role | :dizzy: - Backup Role|
+|-------------|:------------:|:---------------:|
 
 
 + **Project Manager** 
