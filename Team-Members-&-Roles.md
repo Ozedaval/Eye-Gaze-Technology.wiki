@@ -1,4 +1,4 @@
-**Table representing Team Members & Roles**  
+### Table representing Team Members & Roles
 | Team Member | Project Lead | Project Manager | Developer |
 |-------------|:------------:|:---------------:|:---------:|
 | Maojun      | :star:       |                 | :dizzy:   |
@@ -9,7 +9,7 @@
 |**Keys**  |:star: - Primary Role | :dizzy: - Backup Role|
 |-------------|:------------:|:---------------:|
 
-**Description of Team Roles** 
+### Description of Team Roles 
 + **Project Leader** 
     * Works with the developers to articulate technical goals
     * Works with the Project Manager to prioritise technical goals into an agreed plan that ensures quality and a timely 
