@@ -21,3 +21,9 @@ Our project serves personnel with neural diseases that affects their body coordi
     * Daniel Rianto
   + Course Convenor:
     * Dr Charles Gretton
+  + Team members:
+    * Maojun Zhu
+    * Minju Kang
+    * Soobin Lee
+    * Kalaiarasan Somasundaram
+
