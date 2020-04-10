@@ -1,5 +1,4 @@
-<h3> Team Roles </h3>
-
+**Table representing Team Members & Roles**  
 | Team Member | Project Lead | Project Manager | Developer |
 |-------------|:------------:|:---------------:|:---------:|
 | Maojun      | :star:       |                 | :dizzy:   |
