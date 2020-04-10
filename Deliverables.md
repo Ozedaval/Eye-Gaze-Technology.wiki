@@ -1,4 +1,4 @@
-### Deliverable 1: Research & Analysis(Before Week 8:04/05/2020)
+### Deliverable 1: Research & Analysis(Before Week 8: 04/05/2020)
  + **User research Report**  
   The [research](https://drive.google.com/open?id=1zuD1MofWhlCI0AhqKVwiKWvL71lfE-UY) involves:  
     * Collection of data about the end users  
@@ -13,7 +13,7 @@
     * Facial Tracking
     * Eye Gaze Tracking
 
-### Deliverable 2: Two exploratory tools(Before Week 10:18/04/2020)
+### Deliverable 2: Two exploratory tools(Before Week 10: 18/04/2020)
 + The exploratory tools consist of core functions that we expect to use in the future semesters. These tools will act as an evidence of us providing implementations which use the below-mentioned technologies.
   * **Eye gaze tracking**  
     The tool created will be able to imitate cursor movements.
