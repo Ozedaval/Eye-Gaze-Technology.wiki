@@ -1,4 +1,3 @@
-[:arrow_backward: Back to Landing Page](https://github.com/Ozedaval/Eye-Gaze-Technology)
 <h3> Team Roles </h3>
 
 | Team Member | Project Lead | Project Manager | Developer |
