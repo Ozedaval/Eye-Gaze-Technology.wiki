@@ -1,11 +1,5 @@
 <h3> 2.2 Team Roles </h3>
 
-| Team Memebr   | Role          | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
 | Team Member | Project Lead | Project Manager | Developer |
 |-------------|:------------:|:---------------:|:---------:|
 | Maojun      | \alpha      |                 | 	\beta   |
@@ -15,8 +9,8 @@
 
 
 + **Project Manager** 
-    * Responsible to ensure that software development is suitably goverened and reported on
-    * Primary client liason
+    * Responsible to ensure that software development is suitably governed and reported on
+    * Primary client liaison
     * Responsible for Project Management Platforms (Jira & Confluence)
 + **Project Leader** 
     * Works with the developers to articulate technical goals
