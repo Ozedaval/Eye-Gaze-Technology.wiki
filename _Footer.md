@@ -1,1 +1,1 @@
-[:arrow_backward: Back to Landing Page](https://github.com/Ozedaval/Eye-Gaze-Technology#-2-project-administration-)
+[:arrow_backward: Back to Landing Page](https://github.com/Ozedaval/Eye-Gaze-Technology#-1-project-overview-)
