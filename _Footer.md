@@ -1,1 +1,1 @@
-[Back to Landing Page](https://github.com/Ozedaval/Eye-Gaze-Technology)
+[:arrow_backward: Back to Landing Page](https://github.com/Ozedaval/Eye-Gaze-Technology)
