@@ -16,7 +16,7 @@
 + **Project Manager** 
     * Responsible to ensure that software development is suitably governed and reported on
     * Primary client liaison
-    * Responsible for Project Management Platforms (Jira & Confluence)
+    * Responsible for Project Management Platform & Documentation (Jira & Google drive)
 delivery 
 + **Developer** 
     * Responsible for scoping cost, effort and timelines to deliver the technical solutions 
