@@ -3,7 +3,7 @@
   The [research](https://drive.google.com/open?id=1zuD1MofWhlCI0AhqKVwiKWvL71lfE-UY) involves:  
     * Collection of data about the end users  
     * Analysing their common characteristics & difficulties  
-    * Ideating possible solutions while considering the practicality of using it.  
+    * Ideating possible interfaces while considering the practicality of using it.  
 + **Technology analysis Report**  
    The [analysis](https://drive.google.com/open?id=1aSKeFvAeR1rSESju5jD1tsdTcVr-rprK) involves:   
     * Analysing the feasibility of implementing those possible solutions & the usability and quality of it.  
