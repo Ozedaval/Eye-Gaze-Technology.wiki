@@ -10,7 +10,7 @@
     * Analysing  mobile device libraries/APIs + peripherals
 + **Evidence of Progress on exploring Technical Approaches(in form of Code)**  
    The technical approaches will be related to:
-    * Eye Gaze Tracking
+    * Eye gaze Tracking
     * Facial Tracking
 
 
