@@ -6,8 +6,8 @@
     * Ideating possible interfaces while considering the practicality of using it.  
 + **Technology analysis Report**  
    The [analysis](https://drive.google.com/open?id=1aSKeFvAeR1rSESju5jD1tsdTcVr-rprK) involves:   
-    * Analysing the feasibility of implementing those possible solutions & the usability and quality of it.  
-    * Analysing furthermore mobile device libraries/APIs + peripherals
+    * Analysing the feasibility of implementing possible solutions & the usability and quality of it.  
+    * Analysing  mobile device libraries/APIs + peripherals
 + **Evidence of Progress on exploring Technical Approaches(in form of Code)**  
    The technical approaches will be related to:
     * Eye Gaze Tracking
