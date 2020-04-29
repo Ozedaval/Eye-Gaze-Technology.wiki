@@ -8,7 +8,7 @@
 ![Instruction3](https://github.com/Ozedaval/Eye-Gaze-Technology/blob/openCV/Resources/Instruction_3.PNG)
 3. Unzip the downloaded content.
 4. Install the apk on your android phone/emulator & run the application.
-5. Alternatively, You could try using a web-based Android emulator like [apkonline](https://www.apkonline.net/) to run the app.
+5. Alternatively, You could try using a web-based Android emulator to run the app.
 
 For more details on installing the apk on your android phone/emulator.
 Refer to 
