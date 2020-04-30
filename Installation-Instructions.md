@@ -1,4 +1,4 @@
-**Below are the steps to install & run the Android application.**
+**Below are the steps to download & install the Android application.**
 1. When the CI tool is in the passed state, Click the green tick on the landing page;
    The one directly below upload files button.
 ![Instruction1](https://github.com/Ozedaval/Eye-Gaze-Technology/blob/master/Resources/Instruction_1.PNG) 
