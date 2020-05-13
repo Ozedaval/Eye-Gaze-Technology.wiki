@@ -1,4 +1,4 @@
-### Table representing Technical Tools Used
+### Table representing Technical Tools which will be most probably used
 | Domain | Tool |
 |-------------|:------------:|
 | Team Communication     | [Slack](https://techlauncher-eyegaze.slack.com/) & Google Hangout      |
