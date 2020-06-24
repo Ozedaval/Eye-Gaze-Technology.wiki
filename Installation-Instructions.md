@@ -15,6 +15,6 @@ Refer to
 - [CNET](https://www.cnet.com/how-to/how-to-install-apps-outside-of-google-play/)
 
 
-If the app is unable to install, Try uninstalling the existing version of the app. 
+If the apk can't be installed, Try uninstalling the existing version of the app. 
 Refer to 
 - [AndroidAuthority](https://www.androidauthority.com/how-to-delete-apps-android-789537/)
