@@ -1,24 +1,9 @@
-### Deliverable 1: Research & Analysis(Before Week 8: 04/05/2020)
- + **User research Report**  
-  The [research](https://drive.google.com/open?id=1zuD1MofWhlCI0AhqKVwiKWvL71lfE-UY) involves:  
-    * Collection of data about the end users  
-    * Analysing their common characteristics & difficulties  
-    * Ideating possible interfaces while considering the practicality of using it.  
-+ **Technology analysis Report**  
-   The [analysis](https://drive.google.com/open?id=1aSKeFvAeR1rSESju5jD1tsdTcVr-rprK) involves:   
-    * Analysing the feasibility of implementing possible solutions & the usability and quality of it.  
-    * Analysing  mobile device libraries/APIs + peripherals
-+ **Evidence of Progress on exploring Technical Approaches(in form of Code)**  
-   The technical approaches will be related to:
-    * Eye gaze Tracking
-    * Facial Tracking
+### Deliverable 1: Accuracy Improvement of Eye Gaze detection & Documentation of Approaches
+ + At least 3 approaches,which strives for Accuracy Improvement, to be implemented.
+ + Well Defined Documentation on the processes taken to achieve Accuracy Improvement.
 
 
-### Deliverable 2: Two exploratory tools(Before Week 10: 18/05/2020)
-+ The exploratory tools consist of core functions that we expect to use in the future semesters. These tools will act as an evidence of us providing implementations which use the below-mentioned technologies.
-  * **Eye gaze tracking**  
-    The tool created will be able to imitate cursor movements.
-  * **Facial tracking**   
-    The tool created will be able to use facial inputs to imitate cursor movement & click events.
-    
-Further Deliverables will be discovered in next Semester.
+
+### Deliverable 2: Comms Board functionality
+ + Users will be able to communicate by touching visually appealing elements on the screen. Upon touching the elements there will be an audio feedback which dictates the respective word associated with the element.
+ + Content: Will contain a dictionary of around 25 words
