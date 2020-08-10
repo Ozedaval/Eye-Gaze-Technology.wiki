@@ -17,16 +17,16 @@ Our project serves personnel with neural diseases that affects their body coordi
        <li>Ryan Whitmore </li>
        <li>Shannon Glover</li>
       </ul>    
-  ### Tutor
-    * Andy S.
-  ### Course Convenor
-    * Dr Charles Gretton
-  ### Team members
-    * Maojun Zhu
-    * Minju Kang
-    * Soobin Lee
-    * Kalaiarasan Somasundaram
-    * Siyang Xiao
-    * Duong Ngoc Thanh Pham
-    * Yunsung Chung
+### Tutor
+- Andy S.
+### Course Convenor
+-  Dr Charles Gretton
+### Team members
+* Maojun Zhu
+* Minju Kang
+* Soobin Lee
+* Kalaiarasan Somasundaram
+* Siyang Xiao
+* Duong Ngoc Thanh Pham
+* Yunsung Chung
 
