@@ -1,5 +1,4 @@
 - The project has the below constraints:
-  - Affordability of the technology to ensure the cost on software and hardware are under $200.
-  - No hand motions.
-  - No verbal inputs.
+  - Affordability of the technology to ensure the cost on software and hardware are under $300.
+  - Potential End user will not use hand motion or verbal inputs to control the application.
   - Assume that the end-users may have the capacity to focus their eye gaze and control head motions.
