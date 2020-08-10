@@ -2,11 +2,11 @@
 | Name    | Product Owner | Scrum Master | Eye Gaze Developer | Mobile App Developer & DevOps | Spokesperson |
 |---------|:-------------:|:------------:|:------------------:|:-----------------------------:|:------------:|
 | Minju   | :star:        |              |                    | :dizzy:                       |    :star:    |
+| Siyang  |               | :star:       |                    | :dizzy:                       |              |
 | Maojun  |               |              | :star:             | :dizzy:                       |    :dizzy:   |
 | Duong   |               |              | :star:             | :dizzy:                       |              |
-| Siyang  |               | :star:       |                    | :dizzy:                       |              |
-| Soobin  | :dizzy:       |              |                    | :star:                        |              |
 | Yunsung |               | :dizzy:      | :star:             |                               |              |
+| Soobin  | :dizzy:       |              |                    | :star:                        |              |
 | Kalai   |               |              | :dizzy:            | :star:                        |              |
 
 |**Keys**  |:star: - Primary Role | :dizzy: - Backup Role|
