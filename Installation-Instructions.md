@@ -1,7 +1,7 @@
 **Below are the steps to download & install the Android application.**
-1. Once logged on to GitHub, When the CI tool is in the passed state, Click the commit hash on the landing page.
+1. Once logged on to GitHub, When the CI tool is in the passed state, Click the green tick on the landing page.
 ![Instruction1](https://github.com/Ozedaval/Eye-Gaze-Technology/blob/master/Resources/Instruction_1.PNG) 
-2. Click on the green tick mark. Within the popup overlay, Click on Details.
+2. In the popup overlay, Click on Details. .
 ![Instruction2](https://github.com/Ozedaval/Eye-Gaze-Technology/blob/master/Resources/Instruction_2.PNG)
 3. Under "Artifacts", Download the "Explore_APK".
 ![Instruction3](https://github.com/Ozedaval/Eye-Gaze-Technology/blob/master/Resources/Instruction_3.PNG)
