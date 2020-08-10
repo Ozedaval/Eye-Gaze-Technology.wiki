@@ -26,4 +26,7 @@ Our project serves personnel with neural diseases that affects their body coordi
     * Minju Kang
     * Soobin Lee
     * Kalaiarasan Somasundaram
+    * Siyang Xiao
+    * Duong Ngoc Thanh Pham
+    * Yunsung Chung
 
