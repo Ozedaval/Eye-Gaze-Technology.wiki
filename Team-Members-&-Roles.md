@@ -1,29 +1,35 @@
 ### Table representing Team Members & Roles
-| Team Member | Project Manager | Development Leader | USM Manager | Developer |
-|-------------|:---------------:|:------------------:|:-----------:|:---------:|
-| Minju       | :star:          |                    |             | :dizzy:   |
-| Maojun      |                 |  :star:            |             | :dizzy:   |
-| Soobin      |                 |                    |  :dizzy:    | :star:    |
-| Kalai       | :dizzy:         |                    |             | :star:    |
-| Siyang      |                 |                    |  :star:     | :dizzy:   |
-| Duong       |                 |  :dizzy:           |             | :star:    | 
-| Yunsung     |                 |                    |  :dizzy:    | :star:    |
+| Name    | Product Owner | Scrum Master | Eye Gaze Developer | Mobile App Developer & DevOps | Spokesperson |
+|---------|:-------------:|:------------:|:------------------:|:-----------------------------:|:------------:|
+| Minju   | :star:        |              |                    | :dizzy:                       |    :star:    |
+| Maojun  |               |              | :star:             | :dizzy:                       |    :dizzy:   |
+| Duong   |               |              | :star:             | :dizzy:                       |              |
+| Siyang  |               | :star:       |                    | :dizzy:                       |              |
+| Soobin  | :dizzy:       |              |                    | :star:                        |              |
+| Yunsung |               | :dizzy:      | :star:             |                               |              |
+| Kalai   |               |              | :dizzy:            | :star:                        |              |
 
 |**Keys**  |:star: - Primary Role | :dizzy: - Backup Role|
 |-------------|:------------:|:---------------:|
 
 ### Description of Team Roles 
-+ **Project Manager** 
-    * Responsible to ensure that software development is suitably governed and reported on
-    * Primary client liaison
-    * Responsible for Project Management Platform & Documentation (Jira & Google drive)
-delivery 
-+ **Development Leader** 
-    * Works with the developers to articulate technical goals
-    * Works with the Project Manager to prioritise technical goals into an agreed plan that ensures quality and a timely 
-+ **USM Manager** 
-    * Responsible to create and manage the User Story Map
-    * Allocate suitable story points using a consensus-based estimating technique (Planning Poker) with Team
++ **Product Owner** 
+    * Grooming and refining the product backlog
+    * Understanding the development team’s velocity so he/she has a sense of when backlog items may be ready for release
+    * Communicating frequently with the stakeholders
+    * In the sprint review meeting, helping the team demonstrate new features and facilitating conversations with the stakeholders on the direction of the product and the product backlog.
+    * Helps to manage the USM board 
+    * Quality Assurance of Documentation & Audit Slides
+
++ **Scrum Master** 
+    * Make sure the project is following the scrum framework
+    * Work as the administrator of the scrum board
+    * Protect the team from over-committing and scope creep
+    * Schedules meeting  and make sure the project admin  tasks  are done
+    * Quality Assurance of Documentation,Audit Slides
+
 + **Developer**
-    * Responsible for scoping cost, effort, and timelines to deliver the technical solutions 
-    * Builds the deliverables and communicates the status of the software components to the Project Manager and Development Leader
+    * Builds the software in accordance to the requirements
+    * Self Organised 
+    * Ensures transparency during the sprint 
+
