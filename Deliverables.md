@@ -9,7 +9,7 @@
 
 
 ### Estimated Schedule
-|                  Iteration 1(10/08 - 30/08)                 |       Iteration 2(31/08 - 20/09)       |        Iteration 3(21/09-11/10)       |
+|         Iteration 1 <br> (10/08 - 30/08) <br>  WK 3 - 5               |       Iteration 2 <br> (31/08 - 20/09)  <br>  WK 6 - MTWK2         |        Iteration 3<br> (21/09 - 11/10)   <br>  WK 7 - 9  |
 |:-----------------------------------------------------------:|:--------------------------------------:|:-------------------------------------:|
 | UML(Architecting the application - organisation of classes) | EyeGaze Improvement  Approach 2        | Eye Gaze Improvement  Approach 3      |
 | Creating a new App Environment                              | Layout creation                        | Quality of Input Indicator            |
