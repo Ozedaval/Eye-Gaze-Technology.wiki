@@ -9,7 +9,7 @@ _eyegaze/opencvmaxarea - detect()_:<br>
 Idea of finding max area used by contour - https://stackoverflow.com/questions/31504366/opencv-for-java-houghcircles-finding-all-the-wrong-circles
 
 _res/raw/haarcascade eye and face_:<br>
-pre-trained classifer XML from opnecv source (opencv/data/haarcascades/)  - https://docs.opencv.org/4.4.0/
+pre-trained classifer XML from opencv source (opencv/data/haarcascades/)  - https://docs.opencv.org/4.4.0/
 
 
 ### _commsgaze_:
@@ -26,4 +26,4 @@ _res/drawable/border_recyclerview_item_:<br>
 How tos of having a custom border for linear layout from https://stackoverflow.com/questions/15111402/how-can-i-create-a-border-around-an-android-linearlayout/15111515
 
 _res/raw/haarcascade eye and face_:<br>
-pre-trained classifer XML from opnecv source (opencv/data/haarcascades/)  - https://docs.opencv.org/4.4.0/
+pre-trained classifer XML from opencv source (opencv/data/haarcascades/)  - https://docs.opencv.org/4.4.0/
