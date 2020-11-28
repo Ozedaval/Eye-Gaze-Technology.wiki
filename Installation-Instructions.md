@@ -1,5 +1,5 @@
 **Below are the steps to download & install the Android application.**
-##### 1. Once logged on to GitHub, When the CI tool is in the passed state, Click the green tick on the landing page.
+##### 1. Once logged on to GitHub, When the CI tool is in the passed state, Click the green tick on the landing page.  Note: if you are on your mobile phone, use the desktop mode.
 ![Instruction1](https://github.com/Ozedaval/Eye-Gaze-Technology/blob/master/Resources/Instruction_1.PNG) 
 ##### 2. In the popup overlay, Click on Details. .
 ![Instruction2](https://github.com/Ozedaval/Eye-Gaze-Technology/blob/master/Resources/Instruction_2.PNG)
